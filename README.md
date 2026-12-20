@@ -38,14 +38,14 @@
 
 | 檔案 | 大小 | VirusTotal |
 | --- | --- | --- |
-| `ClassicZhuyin.exe` | `6.47 MB` | [VirusTotal](https://www.virustotal.com/gui/file/9a4035968501baec32f56b92b92a429df67f5424fc9b902da6619866994dc869) |
+| `ClassicZhuyin-v1.0.0.exe` | `6.47 MB` | [VirusTotal](https://www.virustotal.com/gui/file/9a4035968501baec32f56b92b92a429df67f5424fc9b902da6619866994dc869) |
 
 <details><summary><strong>SHA-256 雜湊值與驗證指令</strong></summary>
 
 `9a4035968501baec32f56b92b92a429df67f5424fc9b902da6619866994dc869`
 
 ```powershell
-certutil -hashfile ClassicZhuyin.exe SHA256
+certutil -hashfile ClassicZhuyin-v1.0.0.exe SHA256
 ```
 
 </details>
