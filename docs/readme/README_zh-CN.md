@@ -1,12 +1,12 @@
 <div align="center">
 
 <a href="https://blog.dei3c.com/" target="_blank" rel="noopener noreferrer">
-  <img src="https://github.com/user-attachments/assets/2830eb70-512c-4ddb-87ec-5213a6e465b1" alt="得翼科技 | 经典新注音安装器 (Classic Zhuyin)" width="300" />
+  <img src="https://github.com/user-attachments/assets/2830eb70-512c-4ddb-87ec-5213a6e465b1" alt="得翼科技 | 微软旧注音 (ㄅ半) 一键安装器 (Classic Zhuyin)" width="300" />
 </a>
 
-<h1>经典新注音安装器 (Classic Zhuyin)</h1>
+<h1>微软旧注音 (ㄅ半) 一键安装器 (Classic Zhuyin)</h1>
 
-<p>在 Windows 10 / 11 一键还原经典传统新注音输入法体验</p>
+<p>在 Windows 10 / 11 一键还原经典传统旧注音（ㄅ半）输入法体验</p>
 
 <p>
   <a href="../../README.md">繁體中文</a> ·
@@ -38,14 +38,14 @@
 
 | 文件 | 大小 | VirusTotal |
 | --- | --- | --- |
-| `ClassicZhuyin-v1.0.0.exe` | `6.47 MB` | [VirusTotal](https://www.virustotal.com/gui/file/9a4035968501baec32f56b92b92a429df67f5424fc9b902da6619866994dc869) |
+| `ClassicZhuyin-v1.0.1.exe` | `6.59 MB` | [VirusTotal](https://www.virustotal.com/gui/file/b870fffeb445f4500181ce44d5b795a9fefe408bc2d0a26703a6fc73438ed1f9) |
 
 <details><summary><strong>SHA-256 哈希值与验证指令</strong></summary>
 
-`9a4035968501baec32f56b92b92a429df67f5424fc9b902da6619866994dc869`
+`b870fffeb445f4500181ce44d5b795a9fefe408bc2d0a26703a6fc73438ed1f9`
 
 ```powershell
-certutil -hashfile ClassicZhuyin-v1.0.0.exe SHA256
+certutil -hashfile ClassicZhuyin-v1.0.1.exe SHA256
 ```
 
 </details>

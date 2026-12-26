@@ -38,14 +38,14 @@ Visit [GitHub Releases](https://github.com/robert820/winxp-bopomofo-installer/re
 
 | File | Size | VirusTotal |
 | --- | --- | --- |
-| `ClassicZhuyin-v1.0.0.exe` | `6.47 MB` | [VirusTotal](https://www.virustotal.com/gui/file/9a4035968501baec32f56b92b92a429df67f5424fc9b902da6619866994dc869) |
+| `ClassicZhuyin-v1.0.1.exe` | `6.59 MB` | [VirusTotal](https://www.virustotal.com/gui/file/b870fffeb445f4500181ce44d5b795a9fefe408bc2d0a26703a6fc73438ed1f9) |
 
 <details><summary><strong>SHA-256 Hash and Verification Command</strong></summary>
 
-`9a4035968501baec32f56b92b92a429df67f5424fc9b902da6619866994dc869`
+`b870fffeb445f4500181ce44d5b795a9fefe408bc2d0a26703a6fc73438ed1f9`
 
 ```powershell
-certutil -hashfile ClassicZhuyin-v1.0.0.exe SHA256
+certutil -hashfile ClassicZhuyin-v1.0.1.exe SHA256
 ```
 
 </details>
